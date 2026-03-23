@@ -1,0 +1,29 @@
+{
+  "slug": "quantum-counting",
+  "name": "Quantum Counting",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Count solutions to a 2-qubit oracle using QPE applied to Grover's operator.",
+  "industries": [
+    "education",
+    "optimization"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "advanced",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 4,
+  "tags": [
+    "counting",
+    "grover",
+    "qpe"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "year_introduced": 1998
+  }
+}
